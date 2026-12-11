@@ -1,0 +1,12 @@
+﻿# Sistema operativo
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editores
+.idea/
+.vscode/
+*.iml
+
+# Variables de entorno locales
+.env
